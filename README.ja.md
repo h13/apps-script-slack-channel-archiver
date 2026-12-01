@@ -88,7 +88,6 @@ test/
 | `pnpm run test`            | Jest（カバレッジ付き）                   |
 | `pnpm run test -- --watch` | Jest ウォッチモード                      |
 | `pnpm run deploy`          | check → build → dev にデプロイ           |
-| `pnpm run deploy:prod`     | check → build → 本番にデプロイ           |
 
 ## CI/CD
 
