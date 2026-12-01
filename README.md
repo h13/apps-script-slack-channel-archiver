@@ -88,7 +88,6 @@ test/
 | `pnpm run test`            | Jest with coverage                      |
 | `pnpm run test -- --watch` | Jest watch mode                         |
 | `pnpm run deploy`          | check → build → deploy to dev           |
-| `pnpm run deploy:prod`     | check → build → deploy to production    |
 
 ## CI/CD
 
